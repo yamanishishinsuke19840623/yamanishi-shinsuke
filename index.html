@@ -532,7 +532,7 @@ body{cursor:auto;line-height:1.75}
 
     <div class="hero-cta">
       <a href="#plans" class="btn-primary">🤝 スポンサーになる</a>
-      <a href="#contact" class="btn-outline">📩 お問い合わせ</a>
+      <a href="#contact" class="btn-outline" data-ui-contact>お問い合わせ・相談</a>
     </div>
 
     <div class="portal-quick" aria-label="主な情報へ移動"><a href="#business">事業を見る</a><a href="#lectures">講師実績</a><a href="#achievements">活動実績</a><a href="https://ystudio.yamanisi.co.jp/">Yスタジオ＋</a></div>
@@ -607,28 +607,28 @@ body{cursor:auto;line-height:1.75}
     <h2 class="section-title fade-in">事業紹介</h2>
     <p class="section-subtitle fade-in">山西伸典が手がける4つの事業</p>
     <div class="business-grid">
-      <div class="business-card fade-in" onclick="toggleBusiness(this)">
+      <div class="business-card fade-in" tabindex="0" role="button" aria-expanded="false" onclick="toggleBusiness(this)">
         <div class="business-icon">🐡</div>
         <div class="business-name">山西水産</div>
         <div class="business-desc">山口県下関市で100年続くふぐ老舗問屋の4代目として経営を担う。「下関ふぐ」の伝統の味と品質を守りながら、EC展開・海外輸出など未来に向けた改革を推進。</div>
         <div class="business-more">下関が世界に誇る天然とらふぐをはじめ、多彩なふぐ商品を取り扱い。料理店・旅館・ホテルへの業務用卸から、個人向けEC販売まで対応。外国人スタッフとともに、国際競争力のある水産ビジネスへの変革を進めています。ふぐに関するご相談もお気軽に！</div>
         <div class="business-hint"><span class="hint-arrow">▼</span> 詳しく見る</div>
       </div>
-      <div class="business-card fade-in" onclick="toggleBusiness(this)">
+      <div class="business-card fade-in" tabindex="0" role="button" aria-expanded="false" onclick="toggleBusiness(this)">
         <div class="business-icon">🎬</div>
         <div class="business-name">Ystudio Plus（ワイスタジオプラス）</div>
         <div class="business-desc">EC支援・動画制作・コンテンツマーケティングを手がけるクリエイティブスタジオ。<strong style="color:var(--primary);">AIエージェントを活用して、あなたの事業を支援します！</strong></div>
         <div class="business-more">このLPもYstudio Plusが制作。AIツールを活用した業務自動化・コンテンツ生成・LP制作・SNS運用代行など、デジタル化に悩む中小企業を総合支援します。あなたの会社にも同じクオリティのデジタルマーケティングを。まずはお気軽にご相談ください！</div>
         <div class="business-hint"><span class="hint-arrow">▼</span> 詳しく見る</div>
       </div>
-      <div class="business-card fade-in" onclick="toggleBusiness(this)">
+      <div class="business-card fade-in" tabindex="0" role="button" aria-expanded="false" onclick="toggleBusiness(this)">
         <div class="business-icon">🌍</div>
         <div class="business-name">外国人材育成事業</div>
         <div class="business-desc">外国人材の受け入れ・育成・定着支援を通じて、地方の人材課題を解決。文化の違いを超えた「共に働く」チームづくりで、下関の産業を未来につなぐ。</div>
         <div class="business-more">ベトナム・フィリピン・インドネシアなどからの受け入れ実績あり。入国前研修〜配属後フォローまで一気通貫で対応。日本語教育・生活支援・メンタルケアも含めた「定着率重視」の育成プログラムで、人材不足に悩む企業をサポートします。</div>
         <div class="business-hint"><span class="hint-arrow">▼</span> 詳しく見る</div>
       </div>
-      <div class="business-card fade-in" onclick="toggleBusiness(this)">
+      <div class="business-card fade-in" tabindex="0" role="button" aria-expanded="false" onclick="toggleBusiness(this)">
         <div class="business-icon">🎤</div>
         <div class="business-name">ナイトハブル事業 / カオスやストリート</div>
         <div class="business-desc">下関の夜を盛り上げるナイトエコノミー事業と、地域最大の音楽フェスティバル「カオスやストリート」を企画・運営。人と人がつながる"場"を創り続ける。</div>
@@ -729,79 +729,21 @@ body{cursor:auto;line-height:1.75}
 <!-- 講師・登壇実績 -->
 <section id="lectures"><div class="section-inner"><span class="section-label">Lectures & Workshops</span><h2 class="section-title">講師・登壇実績</h2><p class="section-subtitle">実践を通じて、AIや地域での挑戦を伝える活動。</p><article class="lecture-feature">
 <img src="sougyoujuku-2026.webp" width="1000" height="1000" alt="しものせき創業塾の生成AI活用セミナー開催記録" loading="lazy" decoding="async">
-<div class="lecture-detail"><p class="lecture-date"><time datetime="2026-12-15">2026年12月15日</time> ／ 講師・AI活用</p><h3>下関商工会議所「しものせき創業塾」講師</h3><p class="lecture-theme">テーマ：AIエージェント</p><p>創業を目指す方々に向けて、AIエージェントをテーマに2時間の実践型講座を実施。受講者の事業内容をもとにホームページの叩き台を作成し、定食屋のQRコード注文の仕組みもその場で試作しました。</p><ul class="lecture-points"><li>AIを実際に使いながら学ぶ</li><li>創業アイデアをホームページにする</li><li>QRコードで注文できる仕組みを試作する</li></ul><a class="lecture-link" href="#contact">講演・セミナーのご相談</a></div></article></div></section>
+<div class="lecture-detail"><p class="lecture-date"><time datetime="2026-12-15">2026年12月15日</time> ／ 講師・AI活用</p><h3>下関商工会議所「しものせき創業塾」講師</h3><p class="lecture-theme">テーマ：AIエージェント</p><p>創業を目指す方々に向けて、AIエージェントをテーマに2時間の実践型講座を実施。受講者の事業内容をもとにホームページの叩き台を作成し、定食屋のQRコード注文の仕組みもその場で試作しました。</p><ul class="lecture-points"><li>AIを実際に使いながら学ぶ</li><li>創業アイデアをホームページにする</li><li>QRコードで注文できる仕組みを試作する</li></ul><a class="lecture-link" href="#contact" data-ui-contact>講演・セミナーのご相談</a><div class="ui-tools"><button type="button" class="ui-button" data-ui-photo>画像を拡大</button><button type="button" class="ui-button" data-ui-copy="#lectures">実績リンクをコピー</button></div></div></article></div></section>
 
 <!-- ⑤ ACHIEVEMENTS -->
 <section id="achievements">
   <div class="section-inner">
     <span class="section-label">Achievements</span>
     <h2 class="section-title fade-in">活動実績</h2>
-    <p class="section-subtitle fade-in">カードをタップして詳細を見る 👆</p>
-    <div class="achieve-grid">
-      <div class="card-3d fade-in" id="card-yt" onclick="flipCard(this,'yt')">
-        <div class="card-inner">
-          <div class="card-front">
-            <div class="card-icon">📺</div>
-            <div class="card-title">YouTubeチャンネル</div>
-            <div class="card-num" data-count="1330">0</div>
-            <div class="card-label">登録者数（下関ふぐ屋やまちゃん）</div>
-            <div class="flip-hint">タップして詳細 👆</div>
-          </div>
-          <div class="card-back">
-            <div class="card-icon">🎬</div>
-            <div class="card-title">発信の力</div>
-            <div class="card-back-text">ふぐ業界の裏側・AI活用・地域の魅力を毎週発信。「下関ふぐ屋やまちゃん」チャンネルで1,330人が応援中！全国へ下関を届けています。</div>
-          </div>
-        </div>
-      </div>
-      <div class="card-3d fade-in" id="card-book" onclick="flipCard(this,'book')">
-        <div class="card-inner">
-          <div class="card-front">
-            <div class="card-icon">📚</div>
-            <div class="card-title">著書出版</div>
-            <div class="card-num" style="font-size:1.4rem;line-height:1.3;">伝統を守り<br>未来を創る</div>
-            <div class="card-label">関門出版</div>
-            <div class="flip-hint">タップして詳細 👆</div>
-          </div>
-          <div class="card-back">
-            <div class="card-icon">✍️</div>
-            <div class="card-title">言葉で未来を描く</div>
-            <div class="card-back-text">「ふぐ屋の社長、教育者への道」。伝統産業×AI×教育の融合を描いた初著書。Amazon Kindle で全国配信中！</div>
-          </div>
-        </div>
-      </div>
-      <div class="card-3d fade-in" id="card-fest" onclick="flipCard(this,'fest')">
-        <div class="card-inner">
-          <div class="card-front">
-            <div class="card-icon">🎤</div>
-            <div class="card-title">カオスやストリート</div>
-            <div class="card-num" style="font-size:2rem;">音楽フェス</div>
-            <div class="card-label">地域活性化イベント</div>
-            <div class="flip-hint">タップして詳細 👆</div>
-          </div>
-          <div class="card-back">
-            <div class="card-icon">🎵</div>
-            <div class="card-title">人と人をつなぐ場</div>
-            <div class="card-back-text">下関の地域活性化を目的とした音楽フェスティバルを企画・運営。「人と人がつながる面白さ」を体現するイベント。</div>
-          </div>
-        </div>
-      </div>
-      <div class="card-3d fade-in" id="card-speak" onclick="flipCard(this,'speak')">
-        <div class="card-inner">
-          <div class="card-front">
-            <div class="card-icon">🎓</div>
-            <div class="card-title">大学講演</div>
-            <div class="card-num" style="font-size:1.3rem;line-height:1.4;">山口大学<br>平野ゼミ</div>
-            <div class="card-label">2026年6月</div>
-            <div class="flip-hint">タップして詳細 👆</div>
-          </div>
-          <div class="card-back">
-            <div class="card-icon">💡</div>
-            <div class="card-title">好き × 地域課題 = ビジネス</div>
-            <div class="card-back-text">「好きなことと地域課題が重なる部分を広げることがビジネスになる」——消防団10年・PTA7年で積み上げた信頼を武器に、大学での講演活動を展開中。</div>
-          </div>
-        </div>
-      </div>
+    <p class="section-subtitle fade-in">ジャンルから活動を選び、カードを開くと詳細が読めます。</p>
+<div class="ui-filter" id="ui-achieve-filter" role="group" aria-label="活動の絞り込み"><button type="button" data-ui-filter="all" aria-pressed="true">すべて</button><button type="button" data-ui-filter="media" aria-pressed="false">発信・出版</button><button type="button" data-ui-filter="education" aria-pressed="false">講師・教育</button><button type="button" data-ui-filter="community" aria-pressed="false">地域活動</button></div><p class="ui-count" id="ui-achieve-count" role="status" aria-live="polite"></p>
+    <div class="achieve-grid ui-work-grid">
+<details class="ui-work-card" id="card-yt" data-ui-category="media"><summary><span class="ui-tag">発信</span><h3>YouTubeチャンネル</h3><p class="ui-work-value">1,330人</p><p class="ui-work-meta">登録者数（下関ふぐ屋やまちゃん）</p><span class="ui-work-expand">詳細を見る <span aria-hidden="true">＋</span></span></summary><div class="ui-work-body"><p>ふぐ業界の裏側・AI活用・地域の魅力を毎週発信。「下関ふぐ屋やまちゃん」チャンネルで1,330人が応援中！全国へ下関を届けています。</p></div></details>
+<details class="ui-work-card" id="card-book" data-ui-category="media"><summary><span class="ui-tag">出版</span><h3>著書出版</h3><p class="ui-work-value">伝統を守り<br>未来を創る</p><p class="ui-work-meta">関門出版</p><span class="ui-work-expand">詳細を見る <span aria-hidden="true">＋</span></span></summary><div class="ui-work-body"><p>「ふぐ屋の社長、教育者への道」。伝統産業×AI×教育の融合を描いた初著書。Amazon Kindle で全国配信中！</p></div></details>
+<details class="ui-work-card" id="card-fest" data-ui-category="community"><summary><span class="ui-tag">地域活動</span><h3>カオスやストリート</h3><p class="ui-work-value">音楽フェス</p><p class="ui-work-meta">地域活性化イベント</p><span class="ui-work-expand">詳細を見る <span aria-hidden="true">＋</span></span></summary><div class="ui-work-body"><p>下関の地域活性化を目的とした音楽フェスティバルを企画・運営。「人と人がつながる面白さ」を体現するイベント。</p></div></details>
+<details class="ui-work-card" id="card-speak" data-ui-category="education"><summary><span class="ui-tag">講師・教育</span><h3>大学講演</h3><p class="ui-work-value">山口大学<br>平野ゼミ</p><p class="ui-work-meta">2026年6月</p><span class="ui-work-expand">詳細を見る <span aria-hidden="true">＋</span></span></summary><div class="ui-work-body"><p>「好きなことと地域課題が重なる部分を広げることがビジネスになる」——消防団10年・PTA7年で積み上げた信頼を武器に、大学での講演活動を展開中。</p></div></details>
+<details class="ui-work-card" data-ui-category="education"><summary><span class="ui-tag">講師・教育</span><h3>しものせき創業塾</h3><p class="ui-work-value">AIエージェント講座</p><p class="ui-work-meta">2026年12月15日</p><span class="ui-work-expand">詳細を見る <span aria-hidden="true">＋</span></span></summary><div class="ui-work-body"><p>下関商工会議所の創業塾で、ホームページやQRコード注文の仕組みをその場で試作した実践型講座。</p><a class="ui-button" href="#lectures">講座の写真・詳細</a></div></details>
     </div>
   </div>
 </section>
@@ -1006,42 +948,28 @@ body{cursor:auto;line-height:1.75}
     <span class="section-label">FAQ</span>
     <h2 class="section-title fade-in">よくある質問</h2>
     <p class="section-subtitle fade-in">お気軽にどうぞ！</p>
+    <div class="ui-faq-search"><label for="ui-faq-query">質問を検索</label><div class="ui-faq-row"><input id="ui-faq-query" type="search" placeholder="例：費用、講師、相談" autocomplete="off"><button type="button" class="ui-small-button" data-ui-faq-clear>クリア</button><button type="button" class="ui-small-button" data-ui-faq-collapse>すべて閉じる</button></div><p class="ui-count" id="ui-faq-count" role="status" aria-live="polite"></p><p class="ui-faq-empty" id="ui-faq-empty" hidden>該当する質問がありません。別の言葉で検索するか、お問い合わせください。</p></div>
     <div class="faq-list">
-      <div class="faq-item">
-        <button class="faq-q" onclick="toggleFaq(this)">
+      <details class="faq-item ui-faq-item"><summary class="faq-q">
           スポンサーになるとどんなメリットがありますか？
           <span class="faq-icon">＋</span>
-        </button>
-        <div class="faq-a"><div class="faq-a-inner">SNS紹介（Instagram・Facebook・YouTube等）、地域イベント協賛、活動報告など、プランに応じたリターンをご用意しています。特に山口県下関市周辺での認知向上・地域ブランディングに効果的です。</div></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q" onclick="toggleFaq(this)">
+        </summary><div class="faq-a"><div class="faq-a-inner">SNS紹介（Instagram・Facebook・YouTube等）、地域イベント協賛、活動報告など、プランに応じたリターンをご用意しています。特に山口県下関市周辺での認知向上・地域ブランディングに効果的です。</div></div></details>
+      <details class="faq-item ui-faq-item"><summary class="faq-q">
           法人・個人どちらでも申し込めますか？
           <span class="faq-icon">＋</span>
-        </button>
-        <div class="faq-a"><div class="faq-a-inner">はい！法人・個人事業主・個人どちらも大歓迎です。銀行振込・請求書払いに対応しています。まずはお気軽にご連絡ください。</div></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q" onclick="toggleFaq(this)">
+        </summary><div class="faq-a"><div class="faq-a-inner">はい！法人・個人事業主・個人どちらも大歓迎です。銀行振込・請求書払いに対応しています。まずはお気軽にご連絡ください。</div></div></details>
+      <details class="faq-item ui-faq-item"><summary class="faq-q">
           山口県外・全国の企業でも大丈夫ですか？
           <span class="faq-icon">＋</span>
-        </button>
-        <div class="faq-a"><div class="faq-a-inner">もちろんです！全国・海外からのお問い合わせも歓迎しています。Zoomでのオンライン面談に対応していますので、まずはご連絡ください。</div></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q" onclick="toggleFaq(this)">
+        </summary><div class="faq-a"><div class="faq-a-inner">もちろんです！全国・海外からのお問い合わせも歓迎しています。Zoomでのオンライン面談に対応していますので、まずはご連絡ください。</div></div></details>
+      <details class="faq-item ui-faq-item"><summary class="faq-q">
           まず話だけ聞いてみることはできますか？
           <span class="faq-icon">＋</span>
-        </button>
-        <div class="faq-a"><div class="faq-a-inner">ぜひ！フォームから「話だけ聞きたい」とお送りいただければ、Zoomや電話で気軽にご説明します。プレッシャーなし、まずは雑談感覚でどうぞ！</div></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q" onclick="toggleFaq(this)">
+        </summary><div class="faq-a"><div class="faq-a-inner">ぜひ！フォームから「話だけ聞きたい」とお送りいただければ、Zoomや電話で気軽にご説明します。プレッシャーなし、まずは雑談感覚でどうぞ！</div></div></details>
+      <details class="faq-item ui-faq-item"><summary class="faq-q">
           ふぐや山西水産とのコラボ企画はできますか？
           <span class="faq-icon">＋</span>
-        </button>
-        <div class="faq-a"><div class="faq-a-inner">プレミアムプランでは山西水産のふぐ仕入れ体験招待が含まれます。また別途、ふぐを使った商品・イベントコラボも柔軟にご相談いただけます！下関の食文化を一緒に広めましょう。</div></div>
-      </div>
+        </summary><div class="faq-a"><div class="faq-a-inner">プレミアムプランでは山西水産のふぐ仕入れ体験招待が含まれます。また別途、ふぐを使った商品・イベントコラボも柔軟にご相談いただけます！下関の食文化を一緒に広めましょう。</div></div></details>
     </div>
   </div>
 </section>
@@ -1082,7 +1010,8 @@ body{cursor:auto;line-height:1.75}
         <label>メッセージ *</label>
         <textarea name="message" rows="5" placeholder="ご相談内容をご自由にお書きください" required></textarea>
       </div>
-      <button type="submit" class="form-submit">📩 送信する</button>
+      <button type="submit" class="form-submit">メールアプリで送信</button>
+      <p class="ui-inline-status" id="ui-contact-status" role="status" aria-live="polite">このフォームはメールアプリを開く方式です。アプリ内で送信してください。</p>
     </form>
 
     <div class="share-section fade-in">
@@ -1223,6 +1152,7 @@ function goContact() {
 // ===== BUSINESS CARD EXPAND =====
 function toggleBusiness(card){
   var isOpen = card.classList.toggle('open');
+  card.setAttribute('aria-expanded',String(isOpen));
   var hint = card.querySelector('.business-hint');
   if(hint) hint.innerHTML = '<span class="hint-arrow">'+(isOpen?'▲':'▼')+'</span> '+(isOpen?'閉じる':'詳しく見る');
 }
@@ -1517,9 +1447,8 @@ function submitForm(e){
   var body='お名前: '+name+'\n会社名: '+company+'\nメール: '+email+'\n種別: '+type+'\n\nメッセージ:\n'+msg;
   var mailtoLink='mailto:yamanishishinsuke19840623@gmail.com?cc=yamanishishinsuke19840623@gmail.com&subject='+encodeURIComponent('[スポンサー・お問い合わせ] '+type+'（'+name+'）')+'&body='+encodeURIComponent(body);
   window.location.href=mailtoLink;
-  var slot=localStorage.getItem('slot_'+f.querySelector('[name="type"]').value.replace(/[^a-z]/g,''));
-  if(slot&&parseInt(slot)>0)localStorage.setItem('slot_'+f.querySelector('[name="type"]').value.replace(/[^a-z]/g,''),parseInt(slot)-1);
-  showFloat('📩 メーラーが開きます！送信してください。');
+  document.getElementById('ui-contact-status').textContent='メールアプリが開いたら、内容を確認して送信してください。サイト上では送信完了していません。';
+  if(window.portalToast)window.portalToast('メールアプリで内容を確認して送信してください。');
 }
 
 // ===== QR CODE =====
@@ -1591,5 +1520,145 @@ window.addEventListener('scroll',function(){
 <script>
 (()=>{const btn=document.getElementById('portal-menu-toggle'),nav=document.getElementById('portal-nav-links');const close=()=>{nav.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.textContent='メニュー'};btn.addEventListener('click',()=>{const open=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(open));btn.textContent=open?'閉じる':'メニュー'});nav.addEventListener('click',e=>{if(e.target.closest('a'))close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){close();btn.focus()}});document.addEventListener('click',e=>{if(!e.target.closest('#main-nav'))close()});window.matchMedia('(max-width:900px)').addEventListener('change',close)})();
 </script>
+<style id="portal-ui-components">
+:root{--ui-ink:var(--accent);--ui-surface:#fff;--ui-muted:#5d626c;--ui-edge:#d7dae1;--ui-accent:var(--accent)}
+[hidden]{display:none!important}
+.ui-tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;align-items:center}
+.ui-button,.ui-small-button{appearance:none;font:inherit;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:9px 15px;border-radius:8px;border:1px solid var(--ui-edge);background:var(--ui-surface);color:var(--ui-accent);font-weight:700;font-size:.9rem;line-height:1.45;text-decoration:none;cursor:pointer;text-align:center}
+.ui-button:hover,.ui-small-button:hover{border-color:var(--ui-accent);background:#f4f6f9}
+.ui-button:focus-visible,.ui-small-button:focus-visible,.ui-dialog button:focus-visible,.ui-filter button:focus-visible,.ui-faq-search input:focus-visible{outline:3px solid #dca72e;outline-offset:3px}
+.ui-tag{display:inline-flex;width:max-content;max-width:100%;border:1px solid var(--ui-edge);border-radius:50px;padding:4px 11px;font-size:.81rem;font-weight:700;line-height:1.5;color:var(--ui-accent);background:#f7f8fa}
+.ui-filter{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:0;margin:0 0 14px}
+.ui-filter button{appearance:none;border:1px solid var(--ui-edge);background:white;color:var(--ui-ink);font:inherit;font-weight:700;font-size:.9rem;min-height:44px;border-radius:8px;padding:9px 14px;cursor:pointer;line-height:1.45}
+.ui-filter button[aria-pressed="true"]{background:var(--ui-accent);color:white;border-color:var(--ui-accent)}
+.ui-count{font-size:.9rem;line-height:1.6;color:var(--ui-muted);margin:0 0 18px}
+.ui-faq-search{max-width:760px;margin:0 auto 18px}
+.ui-faq-search label{display:block;font-size:.95rem;font-weight:700;margin:0 0 8px}
+.ui-faq-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ui-faq-search input{flex:1;min-width:150px;min-height:46px;padding:10px 14px;border:1px solid var(--ui-edge);border-radius:8px;background:#fff;color:#1a1a2e;font:inherit;font-size:1rem}
+.ui-faq-search .ui-count{margin:8px 0 0}
+.ui-faq-empty{border:1px solid var(--ui-edge);border-radius:8px;padding:16px;background:#fff;color:#3f4754}
+.ui-dialog{border:0;border-radius:18px;padding:0;background:#fff;color:#202330;box-shadow:0 24px 90px #0005;max-height:calc(100dvh - 32px);max-width:calc(100vw - 28px);width:min(520px,calc(100vw - 28px));overflow:auto;margin:auto;overscroll-behavior:contain}
+.ui-dialog::backdrop{background:rgba(8,15,28,.6)}
+.ui-dialog-inner{padding:clamp(18px,4vw,28px)}
+.ui-dialog-head{display:flex;align-items:start;gap:12px;justify-content:space-between;margin-bottom:12px}
+.ui-dialog-head h2{font-size:clamp(1.2rem,4vw,1.55rem);line-height:1.45;letter-spacing:normal;color:var(--ui-accent);margin:0;min-width:0}
+.ui-dialog-close{display:grid;place-items:center;width:44px;height:44px;flex:0 0 44px;border:1px solid var(--ui-edge);border-radius:8px;background:white;color:#232735;font:inherit;font-size:1.5rem;line-height:1;cursor:pointer}
+.ui-dialog p{font-size:.95rem;line-height:1.7;color:#515967;margin:0 0 16px}
+.ui-sheet-options{display:grid;gap:9px}
+.ui-sheet-option{width:100%;display:flex;flex-direction:column;align-items:flex-start;gap:5px;color:var(--ui-accent);text-align:left;padding:13px 16px;border:1px solid var(--ui-edge);background:#fff;border-radius:9px;font:inherit;font-size:1rem;font-weight:700;cursor:pointer}
+.ui-sheet-option:hover{border-color:var(--ui-accent);background:#f6f8fb}
+.ui-sheet-option small{font-size:.85rem;color:#555d69;font-weight:400;line-height:1.55}
+.ui-photo-dialog{width:min(760px,calc(100vw - 28px))}
+.ui-photo-dialog img{width:100%;height:auto;max-height:70dvh;object-fit:contain;display:block;border-radius:8px;background:#f5f6f8}
+.ui-photo-dialog .ui-dialog-inner{padding:16px}
+.ui-toast{position:fixed;z-index:10000;bottom:max(16px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 28px);background:var(--ui-accent);color:#fff;padding:13px 14px;border-radius:10px;box-shadow:0 6px 24px #0003;display:flex;align-items:center;gap:14px;font-size:.9rem;line-height:1.5}
+.ui-toast button{background:transparent;color:white;border:1px solid #fff8;border-radius:6px;min-width:38px;min-height:38px;cursor:pointer;font:inherit}
+.ui-toast-message{overflow-wrap:anywhere}
+.ui-inline-status{font-size:.92rem;line-height:1.6;margin:8px 0;overflow-wrap:anywhere}
+.ui-inline-status[data-error="true"]{color:#ffdbdb;background:rgba(95,6,12,.55);border:1px solid #ffcbcb;padding:12px;border-radius:8px}
+.ui-inline-status[data-error="false"]{color:inherit}
+.ui-nav-backdrop{position:fixed;inset:0;background:#10172788;border:0;cursor:pointer}
+.ui-faq-item summary{cursor:pointer;list-style:none}
+.ui-faq-item summary::-webkit-details-marker{display:none}
+.ui-faq-item[open] .faq-icon{transform:rotate(45deg)}
+.ui-faq-item .faq-a{max-height:none;overflow:visible}
+.ui-faq-item:not([open]) .faq-a{display:none}
+@media(max-width:640px){.ui-filter{gap:6px}.ui-filter button{padding:9px 12px}.ui-tools .ui-button{flex:1;min-width:120px}.ui-dialog.ui-bottom-sheet{margin:auto auto 0;max-width:100%;width:100%;max-height:88dvh;border-radius:18px 18px 0 0}.ui-bottom-sheet .ui-dialog-inner{padding-bottom:max(20px,env(safe-area-inset-bottom))}.ui-bottom-sheet .ui-dialog-head{padding-top:7px}.ui-bottom-sheet .ui-dialog-head:before{content:"";position:absolute;top:7px;left:calc(50% - 19px);width:38px;height:4px;background:#c6ccd6;border-radius:4px}.ui-toast{bottom:max(14px,env(safe-area-inset-bottom))}}
+@media(prefers-reduced-motion:reduce){.ui-dialog,.ui-toast,.ui-filter button{transition:none!important;animation:none!important}}
+</style>
+<style id="portal-ui-personal">
+:root{--ui-accent:var(--accent);--ui-ink:var(--text);--ui-edge:var(--border);--ui-muted:var(--text-light)}
+.ui-work-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:14px}
+.ui-work-card{background:#fff;border:1px solid var(--border);border-radius:12px;overflow:hidden;box-shadow:0 4px 16px rgba(93,62,26,.06)}
+.ui-work-card summary{padding:20px;cursor:pointer;list-style:none;display:flex;flex-direction:column;align-items:flex-start;gap:9px;min-height:208px}
+.ui-work-card summary::-webkit-details-marker{display:none}
+.ui-work-card summary:focus-visible{outline:3px solid var(--primary);outline-offset:-3px}
+.ui-work-card h3{font-size:1.05rem;color:var(--accent);line-height:1.6}
+.ui-work-value{font-size:1.2rem;font-weight:800;color:var(--primary-deep);line-height:1.45}
+.ui-work-meta{font-size:.88rem;color:var(--text-light)}
+.ui-work-expand{display:flex;justify-content:space-between;width:100%;font-size:.9rem;color:var(--accent);font-weight:700;margin-top:auto;border-top:1px solid var(--border);padding-top:10px}
+.ui-work-card[open] .ui-work-expand span{transform:rotate(45deg)}
+.ui-work-card .ui-work-body{border-top:1px solid var(--border);padding:16px 20px;font-size:.95rem;color:var(--text);line-height:1.85}
+.ui-work-body .ui-button{margin-top:12px}
+.ui-faq-item summary{padding:18px 0}
+.ui-faq-item[open] .faq-a{max-height:none}
+.ui-nav-backdrop{z-index:890}
+#main-nav .nav-links a[aria-current="location"]{color:#f7db8a;text-decoration:underline;text-underline-offset:5px}
+.business-card:focus-visible{outline:3px solid var(--primary);outline-offset:3px}
+.business-card.open .business-more{max-height:600px}
+@media(max-width:900px){#main-nav .nav-links.open{position:fixed;top:62px;bottom:0;right:0;left:auto;width:min(85vw,360px);max-height:none;align-content:start;padding:16px 20px 28px;gap:5px;overflow:auto;box-shadow:-6px 0 20px #0003}body.ui-drawer-open{overflow:hidden}.ui-work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.ui-work-grid{grid-template-columns:1fr}.ui-work-card summary{min-height:0}.ui-filter{justify-content:flex-start}.ui-work-expand{margin-top:6px}}
+</style>
+<button type="button" class="ui-nav-backdrop" id="ui-nav-backdrop" tabindex="-1" aria-label="メニューを閉じる" hidden></button>
+<dialog class="ui-dialog ui-bottom-sheet" id="ui-contact-sheet" aria-labelledby="ui-contact-title"><div class="ui-dialog-inner"><div class="ui-dialog-head"><h2 id="ui-contact-title">どんなご相談ですか？</h2><button type="button" class="ui-dialog-close" data-ui-close aria-label="閉じる">×</button></div><p>ご相談内容を選ぶと、お問い合わせフォームに移動します。</p><div class="ui-sheet-options"><button type="button" class="ui-sheet-option" data-ui-choice="講演・セミナー依頼">講演・セミナーを依頼<small>学校・団体・事業者向けの登壇相談</small></button><button type="button" class="ui-sheet-option" data-ui-choice="AI活用相談">AI活用・業務改善<small>AIでやりたいことや、業務の自動化について</small></button><button type="button" class="ui-sheet-option" data-ui-choice="コラボ・取材">コラボ・取材<small>地域での企画、メディア・取材のご相談</small></button><button type="button" class="ui-sheet-option" data-ui-choice="スポンサー申し込み">スポンサーについて<small>協賛・応援に関するご相談</small></button><button type="button" class="ui-sheet-option" data-ui-choice="その他">その他・まず話したい<small>内容が決まっていなくても大丈夫です</small></button></div></div></dialog>
+<dialog class="ui-dialog ui-photo-dialog" id="ui-photo-dialog" aria-labelledby="ui-photo-title"><div class="ui-dialog-inner"><div class="ui-dialog-head"><h2 id="ui-photo-title">講師・登壇実績の写真</h2><button type="button" class="ui-dialog-close" data-ui-close aria-label="閉じる">×</button></div><img id="ui-photo-image" alt="講師・登壇実績の写真"></div></dialog>
+<div class="ui-toast" id="ui-toast" hidden><span class="ui-toast-message" id="ui-toast-text" role="status" aria-live="polite"></span><button type="button" data-ui-toast-close aria-label="通知を閉じる">×</button></div>
+<script id="portal-ui-script">
+(function(){
+'use strict';
+const root=document, $=(s,r=root)=>r.querySelector(s), $$=(s,r=root)=>Array.from(r.querySelectorAll(s));
+let toastTimer;
+function toast(message){const box=$('#ui-toast'),txt=$('#ui-toast-text');if(!box||!txt)return;clearTimeout(toastTimer);box.hidden=false;txt.textContent=message;toastTimer=setTimeout(()=>{box.hidden=true;txt.textContent=''},5000)}
+window.portalToast=toast;
+$('[data-ui-toast-close]')?.addEventListener('click',()=>{clearTimeout(toastTimer);$('#ui-toast').hidden=true;$('#ui-toast-text').textContent=''});
+// Dialogs are native so Escape, focus containment and semantics work without custom traps.
+let lastDialogTrigger=null;
+function openDialog(d, trigger){if(!d)return false;lastDialogTrigger=trigger;if(typeof d.showModal!=='function')return false;if(!d.open)d.showModal();return true}
+$$('.ui-dialog').forEach(d=>{
+ d.querySelector('[data-ui-close]')?.addEventListener('click',()=>d.close());
+ d.addEventListener('click',e=>{if(e.target===d){const rect=d.getBoundingClientRect();if(e.clientX<rect.left||e.clientX>rect.right||e.clientY<rect.top||e.clientY>rect.bottom)d.close()}});
+ d.addEventListener('close',()=>{if(lastDialogTrigger?.isConnected)lastDialogTrigger.focus({preventScroll:true});lastDialogTrigger=null});
+});
+$$('[data-ui-contact]').forEach(a=>a.addEventListener('click',e=>{if(openDialog($('#ui-contact-sheet'),a))e.preventDefault()}));
+$$('[data-ui-choice]').forEach(b=>b.addEventListener('click',()=>{
+ const d=$('#ui-contact-sheet'),f=$('#contact-form'),sel=$('#inquiry-type')||$('#service');
+ if(sel){const value=b.dataset.uiChoice;const opt=Array.from(sel.options).find(x=>x.value===value);if(opt)sel.value=value;}
+ lastDialogTrigger=null;d?.close();
+ if(f){location.hash='contact';f.querySelector('input')?.focus({preventScroll:true})}
+}));
+$$('[data-ui-photo]').forEach(b=>b.addEventListener('click',()=>{
+ const img=b.closest('.lecture-feature')?.querySelector('img'),target=$('#ui-photo-image');if(!img||!target)return;
+ target.src=img.currentSrc||img.src;target.alt=img.alt||'講師・登壇実績の写真';openDialog($('#ui-photo-dialog'),b);
+}));
+$$('[data-ui-copy]').forEach(b=>b.addEventListener('click',async()=>{
+ const u=new URL(location.href);u.hash=b.dataset.uiCopy||'';
+ try{if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(u.href)}else{const t=document.createElement('textarea');t.value=u.href;t.style.position='fixed';t.style.opacity='0';document.body.append(t);t.select();const ok=document.execCommand('copy');t.remove();if(!ok)throw Error('copy')};toast('リンクをコピーしました')}
+ catch(e){toast('コピーできませんでした。ブラウザの共有機能をご利用ください。')}
+}));
+// Filter and collapse FAQ answers without losing any text.
+const faq=$('#faq'), input=$('#ui-faq-query');
+if(faq&&input){
+ const items=$$('.faq-list .faq-item',faq), count=$('#ui-faq-count'),empty=$('#ui-faq-empty');
+ const norm=s=>s.normalize('NFKC').toLowerCase().trim();
+ function search(){const q=norm(input.value);let n=0;items.forEach(el=>{const match=!q||norm(el.textContent).includes(q);el.hidden=!match;if(match)n++;else if(el.tagName==='DETAILS')el.open=false});count.textContent=n+'件の質問';empty.hidden=n!==0}
+ input.addEventListener('input',search);$('[data-ui-faq-clear]').addEventListener('click',()=>{input.value='';search();input.focus()});$('[data-ui-faq-collapse]').addEventListener('click',()=>items.forEach(x=>{if(x.tagName==='DETAILS')x.open=false}));search();
+}
+// Mobile drawer uses existing page navigation as its content.
+const toggle=$('#portal-menu-toggle')||$('#hd-ham'), nav=$('#portal-nav-links')||$('#mob-nav'), scrim=$('#ui-nav-backdrop');
+if(toggle&&nav&&scrim){
+ const mq=matchMedia(toggle.id==='portal-menu-toggle'?'(max-width:900px)':'(max-width:1280px)');
+ const sync=()=>{const open=mq.matches&&toggle.getAttribute('aria-expanded')==='true';scrim.hidden=!open;document.body.classList.toggle('ui-drawer-open',open);if(open)nav.querySelector('a')?.focus({preventScroll:true})};
+ new MutationObserver(sync).observe(toggle,{attributes:true,attributeFilter:['aria-expanded']});
+ mq.addEventListener('change',sync);scrim.addEventListener('click',()=>{toggle.click();toggle.focus()});
+ document.addEventListener('keydown',e=>{
+   if(e.key!=='Tab'||scrim.hidden)return;const f=[toggle,...$$('a[href]',nav)];let i=f.indexOf(document.activeElement);if(e.shiftKey&&i===0){e.preventDefault();f.at(-1)?.focus()}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0]?.focus()}
+ });sync();
+}
+// Highlight the currently viewed anchor in existing navigation.
+const links=$$('#main-nav .nav-links a[href^="#"],.hd-nav a[href^="#"],.mob-nav a[href^="#"]');
+const sections=[...new Set(links.map(a=>a.getAttribute('href')))].map(h=>({h,el:document.getElementById(h.slice(1))})).filter(x=>x.el);
+let queued=false;
+function current(){queued=false;const top=100;const sorted=sections.filter(x=>x.el.getBoundingClientRect().top<=top).sort((a,b)=>b.el.getBoundingClientRect().top-a.el.getBoundingClientRect().top);const h=sorted[0]?.h;links.forEach(a=>{if(a.getAttribute('href')===h)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})}
+window.addEventListener('scroll',()=>{if(!queued){queued=true;requestAnimationFrame(current)}},{passive:true});current();
+})();
+</script>
+<script>(function(){
+const tabs=[...document.querySelectorAll('#ui-achieve-filter button')],cards=[...document.querySelectorAll('.ui-work-card')],out=document.getElementById('ui-achieve-count');let opened=new Set(),reward=false;
+function filter(key){let n=0;tabs.forEach(t=>t.setAttribute('aria-pressed',String(t.dataset.uiFilter===key)));cards.forEach(c=>{const match=key==='all'||c.dataset.uiCategory===key;c.hidden=!match;if(match)n++;else c.open=false});out.textContent=n+'件の活動実績'}
+tabs.forEach(t=>t.addEventListener('click',()=>filter(t.dataset.uiFilter)));filter('all');
+cards.forEach(c=>c.addEventListener('toggle',()=>{if(c.open){opened.add(c);if(opened.size>=3&&!reward){reward=true;window.portalToast?.('活動実績を3件読みました')}}}));
+document.querySelectorAll('.business-card[role="button"]').forEach(c=>c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();c.click()}}));
+})();</script>
 </body>
 </html>
